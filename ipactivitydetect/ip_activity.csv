@@ -1,0 +1,8 @@
+ip,port_count,avg_time_between_conn,is_blacklisted,label
+192.168.1.10,5,30,0,normal
+192.168.1.11,4,40,0,normal
+10.0.0.5,50,1,1,suspicious
+172.16.0.8,45,2,0,suspicious
+192.168.1.15,6,25,0,normal
+10.0.0.9,40,3,1,suspicious
+192.168.1.20,7,20,0,normal
